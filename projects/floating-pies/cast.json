@@ -1,0 +1,102 @@
+{
+  "hero": {
+    "skin": "#f4c89b",
+    "hair": {
+      "style": "beanie",
+      "color": "#f4efe4"
+    },
+    "scarf": "#f6ecd8",
+    "outfit": {
+      "torso": {
+        "kind": "varsity",
+        "color": "#d86024",
+        "strip": "#f8f2e4",
+        "trim": "#242830"
+      },
+      "sleeves": {
+        "color": "#d86024",
+        "length": 0.9,
+        "cuff": "#f4ecd8"
+      },
+      "legs": {
+        "color": "#26344a",
+        "length": 1.0,
+        "shoes": "#f0ece4"
+      }
+    }
+  },
+  "rival": {
+    "skin": "#dfa97e",
+    "hair": {
+      "style": "spikyTop",
+      "color": "#261c16"
+    },
+    "scarf": "#c8241c",
+    "outfit": {
+      "torso": {
+        "kind": "coat",
+        "color": "#3c5474",
+        "trim": "#d8a83c"
+      },
+      "sleeves": {
+        "color": "#3c5474",
+        "length": 0.85,
+        "cuff": "#d8a83c"
+      },
+      "legs": {
+        "color": "#38322c",
+        "length": 1.0,
+        "shoes": "#261c16"
+      }
+    }
+  },
+  "guard": {
+    "skin": "#d49a6e",
+    "hair": {
+      "style": "beanie",
+      "color": "#b48232"
+    },
+    "scarf": "#8c2018",
+    "outfit": {
+      "torso": {
+        "kind": "coat",
+        "color": "#7a4c2a",
+        "trim": "#c89a38"
+      },
+      "sleeves": {
+        "color": "#7a4c2a",
+        "length": 0.8
+      },
+      "legs": {
+        "color": "#3c3028",
+        "length": 1.0,
+        "shoes": "#281e18"
+      }
+    }
+  },
+  "elder": {
+    "skin": "#e6b88e",
+    "hair": {
+      "style": "curly",
+      "color": "#ece8e0"
+    },
+    "scarf": "#9c6e38",
+    "outfit": {
+      "torso": {
+        "kind": "coat",
+        "color": "#5c4a38",
+        "trim": "#cca048"
+      },
+      "sleeves": {
+        "color": "#5c4a38",
+        "length": 0.9,
+        "cuff": "#b48838"
+      },
+      "legs": {
+        "color": "#342d26",
+        "length": 1.0,
+        "shoes": "#241d18"
+      }
+    }
+  }
+}

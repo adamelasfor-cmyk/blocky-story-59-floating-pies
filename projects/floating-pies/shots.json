@@ -1,0 +1,5901 @@
+{
+  "fps": 30,
+  "width": 720,
+  "height": 960,
+  "cast": {
+    "hero": {
+      "skin": "#f4c89b",
+      "hair": {
+        "style": "beanie",
+        "color": "#f4efe4"
+      },
+      "scarf": "#f6ecd8",
+      "outfit": {
+        "torso": {
+          "kind": "varsity",
+          "color": "#d86024",
+          "strip": "#f8f2e4",
+          "trim": "#242830"
+        },
+        "sleeves": {
+          "color": "#d86024",
+          "length": 0.9,
+          "cuff": "#f4ecd8"
+        },
+        "legs": {
+          "color": "#26344a",
+          "length": 1.0,
+          "shoes": "#f0ece4"
+        }
+      }
+    },
+    "rival": {
+      "skin": "#dfa97e",
+      "hair": {
+        "style": "spikyTop",
+        "color": "#261c16"
+      },
+      "scarf": "#c8241c",
+      "outfit": {
+        "torso": {
+          "kind": "coat",
+          "color": "#3c5474",
+          "trim": "#d8a83c"
+        },
+        "sleeves": {
+          "color": "#3c5474",
+          "length": 0.85,
+          "cuff": "#d8a83c"
+        },
+        "legs": {
+          "color": "#38322c",
+          "length": 1.0,
+          "shoes": "#261c16"
+        }
+      }
+    },
+    "guard": {
+      "skin": "#d49a6e",
+      "hair": {
+        "style": "beanie",
+        "color": "#b48232"
+      },
+      "scarf": "#8c2018",
+      "outfit": {
+        "torso": {
+          "kind": "coat",
+          "color": "#7a4c2a",
+          "trim": "#c89a38"
+        },
+        "sleeves": {
+          "color": "#7a4c2a",
+          "length": 0.8
+        },
+        "legs": {
+          "color": "#3c3028",
+          "length": 1.0,
+          "shoes": "#281e18"
+        }
+      }
+    },
+    "elder": {
+      "skin": "#e6b88e",
+      "hair": {
+        "style": "curly",
+        "color": "#ece8e0"
+      },
+      "scarf": "#9c6e38",
+      "outfit": {
+        "torso": {
+          "kind": "coat",
+          "color": "#5c4a38",
+          "trim": "#cca048"
+        },
+        "sleeves": {
+          "color": "#5c4a38",
+          "length": 0.9,
+          "cuff": "#b48838"
+        },
+        "legs": {
+          "color": "#342d26",
+          "length": 1.0,
+          "shoes": "#241d18"
+        }
+      }
+    }
+  },
+  "shots": [
+    {
+      "id": "01_pirateHarbor",
+      "frames": 130,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 6,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            },
+            {
+              "clip": "shrugOut",
+              "at": 65
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smile"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "steam",
+          "pos": [
+            -0.5,
+            3.0,
+            2.2
+          ],
+          "rate": 7
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.2,
+              6.2,
+              17.5
+            ],
+            "target": [
+              0.0,
+              4.4,
+              -2.0
+            ]
+          },
+          {
+            "f": 130,
+            "pos": [
+              -1.2,
+              4.6,
+              11.4
+            ],
+            "target": [
+              0.0,
+              3.5,
+              2.0
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "02_pirateHarbor",
+      "frames": 93,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -1.4,
+                1.6
+              ]
+            },
+            {
+              "f": 93,
+              "pos": [
+                0.8,
+                2.7
+              ]
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.8,
+              5.2,
+              14.5
+            ],
+            "target": [
+              0.0,
+              3.6,
+              0.5
+            ]
+          },
+          {
+            "f": 93,
+            "pos": [
+              -0.8,
+              4.4,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "03_pirateHarbor",
+      "frames": 81,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "whistle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 81,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "04_pirateHarbor",
+      "frames": 108,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.6,
+              4.2,
+              10.6
+            ],
+            "target": [
+              0.2,
+              3.6,
+              1.4
+            ]
+          },
+          {
+            "f": 108,
+            "pos": [
+              1.4,
+              4.0,
+              8.8
+            ],
+            "target": [
+              0.2,
+              3.7,
+              1.4
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "05_pirateHarbor",
+      "frames": 90,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -2.8,
+                1.4
+              ]
+            },
+            {
+              "f": 90,
+              "pos": [
+                -0.5999999999999999,
+                2.5
+              ]
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "whistle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 90,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 24,
+          "area": [
+            -10.5,
+            -6.5,
+            10.5,
+            -1.5
+          ],
+          "facing": 0,
+          "cheer": 0.0,
+          "spears": 0.15,
+          "mood": "alright",
+          "seed": 1833
+        }
+      ]
+    },
+    {
+      "id": "06_pirateHarbor",
+      "frames": 155,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.4,
+              4.0,
+              9.4
+            ],
+            "target": [
+              0.0,
+              3.7,
+              1.5
+            ]
+          },
+          {
+            "f": 155,
+            "pos": [
+              -0.4,
+              3.9,
+              8.0
+            ],
+            "target": [
+              0.0,
+              3.8,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "07_pirateHarbor",
+      "frames": 92,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "whistle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "steam",
+          "pos": [
+            -0.5,
+            3.0,
+            2.2
+          ],
+          "rate": 7
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.8,
+              5.2,
+              14.5
+            ],
+            "target": [
+              0.0,
+              3.6,
+              0.5
+            ]
+          },
+          {
+            "f": 92,
+            "pos": [
+              -0.8,
+              4.4,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "08_pirateHarbor",
+      "frames": 132,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -1.4,
+                1.6
+              ]
+            },
+            {
+              "f": 132,
+              "pos": [
+                0.8,
+                2.7
+              ]
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "steam",
+          "pos": [
+            -0.5,
+            3.0,
+            2.2
+          ],
+          "rate": 7
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 132,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "09_pirateHarbor",
+      "frames": 138,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "whistle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "steam",
+          "pos": [
+            -0.5,
+            3.0,
+            2.2
+          ],
+          "rate": 7
+        },
+        {
+          "type": "embers",
+          "area": [
+            -5,
+            -4,
+            5,
+            4
+          ],
+          "count": 42
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.6,
+              4.2,
+              10.6
+            ],
+            "target": [
+              0.2,
+              3.6,
+              1.4
+            ]
+          },
+          {
+            "f": 138,
+            "pos": [
+              1.4,
+              4.0,
+              8.8
+            ],
+            "target": [
+              0.2,
+              3.7,
+              1.4
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "10_pirateHarbor",
+      "frames": 102,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 102,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "11_pirateHarbor",
+      "frames": 104,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -2.8,
+                1.4
+              ]
+            },
+            {
+              "f": 104,
+              "pos": [
+                -0.5999999999999999,
+                2.5
+              ]
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "whistle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.4,
+              4.0,
+              9.4
+            ],
+            "target": [
+              0.0,
+              3.7,
+              1.5
+            ]
+          },
+          {
+            "f": 104,
+            "pos": [
+              -0.4,
+              3.9,
+              8.0
+            ],
+            "target": [
+              0.0,
+              3.8,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "12_pirateHarbor",
+      "frames": 118,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "whistle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "furious_george"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.8,
+              5.2,
+              14.5
+            ],
+            "target": [
+              0.0,
+              3.6,
+              0.5
+            ]
+          },
+          {
+            "f": 118,
+            "pos": [
+              -0.8,
+              4.4,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "13_pirateHarbor",
+      "frames": 131,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        },
+        {
+          "character": "elder",
+          "pos": [
+            2.2,
+            1.8
+          ],
+          "yaw": -42,
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smile"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 131,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 24,
+          "area": [
+            -10.5,
+            -6.5,
+            10.5,
+            -1.5
+          ],
+          "facing": 0,
+          "cheer": 0.0,
+          "spears": 0.45,
+          "mood": "alright",
+          "seed": 1841
+        }
+      ]
+    },
+    {
+      "id": "14_pirateHarbor",
+      "frames": 119,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "stare"
+            }
+          ],
+          "blink": false
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 40,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.0,
+              4.1,
+              8.2
+            ],
+            "target": [
+              0.0,
+              4.0,
+              1.8
+            ]
+          },
+          {
+            "f": 119,
+            "pos": [
+              0.0,
+              4.1,
+              7.2
+            ],
+            "target": [
+              0.0,
+              4.0,
+              1.8
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "15_pirateHarbor",
+      "frames": 70,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "FIRE_WARM",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "whistle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 70,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "16_pirateHarbor",
+      "frames": 115,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "RAIN_OVERCAST",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "elder",
+          "pos": [
+            2.2,
+            1.8
+          ],
+          "yaw": -42,
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smile"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.4,
+              4.0,
+              9.4
+            ],
+            "target": [
+              0.0,
+              3.7,
+              1.5
+            ]
+          },
+          {
+            "f": 115,
+            "pos": [
+              -0.4,
+              3.9,
+              8.0
+            ],
+            "target": [
+              0.0,
+              3.8,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "17_pirateHarbor",
+      "frames": 80,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "RAIN_OVERCAST",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -2.8,
+                1.4
+              ]
+            },
+            {
+              "f": 80,
+              "pos": [
+                -0.5999999999999999,
+                2.5
+              ]
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "whistle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.8,
+              5.2,
+              14.5
+            ],
+            "target": [
+              0.0,
+              3.6,
+              0.5
+            ]
+          },
+          {
+            "f": 80,
+            "pos": [
+              -0.8,
+              4.4,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "18_pirateHarbor",
+      "frames": 29,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "RAIN_OVERCAST",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 29,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "19_pirateHarbor",
+      "frames": 152,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "RAIN_OVERCAST",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "elder",
+          "pos": [
+            2.2,
+            1.8
+          ],
+          "yaw": -42,
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smile"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.6,
+              4.2,
+              10.6
+            ],
+            "target": [
+              0.2,
+              3.6,
+              1.4
+            ]
+          },
+          {
+            "f": 152,
+            "pos": [
+              1.4,
+              4.0,
+              8.8
+            ],
+            "target": [
+              0.2,
+              3.7,
+              1.4
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "20_pirateHarbor",
+      "frames": 94,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "RAIN_OVERCAST",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -1.4,
+                1.6
+              ]
+            },
+            {
+              "f": 94,
+              "pos": [
+                0.8,
+                2.7
+              ]
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rain",
+          "area": [
+            -12,
+            -10,
+            12,
+            10
+          ],
+          "count": 90
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 94,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "21_pirateHarbor",
+      "frames": 22,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "RAIN_OVERCAST",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "panicFlail",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "absolutely_shocked"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "whistle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "panicFlail",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "shocked"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.4,
+              4.0,
+              9.4
+            ],
+            "target": [
+              0.0,
+              3.7,
+              1.5
+            ]
+          },
+          {
+            "f": 22,
+            "pos": [
+              -0.4,
+              3.9,
+              8.0
+            ],
+            "target": [
+              0.0,
+              3.8,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ],
+        "shake": [
+          {
+            "f0": 4,
+            "f1": 22,
+            "ampDeg": [
+              1.2,
+              0.9
+            ],
+            "mode": "random"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 24,
+          "area": [
+            -10.5,
+            -6.5,
+            10.5,
+            -1.5
+          ],
+          "facing": 0,
+          "cheer": 0.0,
+          "spears": 0.15,
+          "mood": "shocked",
+          "seed": 1849
+        }
+      ]
+    },
+    {
+      "id": "22_pirateHarbor",
+      "frames": 118,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "RAIN_OVERCAST",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.8,
+              5.2,
+              14.5
+            ],
+            "target": [
+              0.0,
+              3.6,
+              0.5
+            ]
+          },
+          {
+            "f": 118,
+            "pos": [
+              -0.8,
+              4.4,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "23_pirateHarbor",
+      "frames": 76,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "RAIN_OVERCAST",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -2.8,
+                1.4
+              ]
+            },
+            {
+              "f": 76,
+              "pos": [
+                -0.5999999999999999,
+                2.5
+              ]
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "whistle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rain",
+          "area": [
+            -12,
+            -10,
+            12,
+            10
+          ],
+          "count": 90
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 76,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "24_pirateHarbor",
+      "frames": 125,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "RAIN_OVERCAST",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "elder",
+          "pos": [
+            2.2,
+            1.8
+          ],
+          "yaw": -42,
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smile"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.6,
+              4.2,
+              10.6
+            ],
+            "target": [
+              0.2,
+              3.6,
+              1.4
+            ]
+          },
+          {
+            "f": 125,
+            "pos": [
+              1.4,
+              4.0,
+              8.8
+            ],
+            "target": [
+              0.2,
+              3.7,
+              1.4
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "25_pirateHarbor",
+      "frames": 24,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "RAIN_OVERCAST",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "stare"
+            }
+          ],
+          "blink": false
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "whistle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 40,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.0,
+              4.1,
+              8.2
+            ],
+            "target": [
+              0.0,
+              4.0,
+              1.8
+            ]
+          },
+          {
+            "f": 24,
+            "pos": [
+              0.0,
+              4.1,
+              7.2
+            ],
+            "target": [
+              0.0,
+              4.0,
+              1.8
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "26_pirateHarbor",
+      "frames": 141,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "RAIN_OVERCAST",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "stare"
+            }
+          ],
+          "blink": false
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 40,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.0,
+              4.1,
+              8.2
+            ],
+            "target": [
+              0.0,
+              4.0,
+              1.8
+            ]
+          },
+          {
+            "f": 141,
+            "pos": [
+              0.0,
+              4.1,
+              7.2
+            ],
+            "target": [
+              0.0,
+              4.0,
+              1.8
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "27_pirateHarbor",
+      "frames": 42,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "RAIN_OVERCAST",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "stare"
+            }
+          ],
+          "blink": false
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "whistle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 40,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.0,
+              4.1,
+              8.2
+            ],
+            "target": [
+              0.0,
+              4.0,
+              1.8
+            ]
+          },
+          {
+            "f": 42,
+            "pos": [
+              0.0,
+              4.1,
+              7.2
+            ],
+            "target": [
+              0.0,
+              4.0,
+              1.8
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "28_pirateHarbor",
+      "frames": 77,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "RAIN_OVERCAST",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rain",
+          "area": [
+            -12,
+            -10,
+            12,
+            10
+          ],
+          "count": 90
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 77,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "29_pirateHarbor",
+      "frames": 145,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "RAIN_OVERCAST",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -2.8,
+                1.4
+              ]
+            },
+            {
+              "f": 145,
+              "pos": [
+                -0.5999999999999999,
+                2.5
+              ]
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "whistle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.6,
+              4.2,
+              10.6
+            ],
+            "target": [
+              0.2,
+              3.6,
+              1.4
+            ]
+          },
+          {
+            "f": 145,
+            "pos": [
+              1.4,
+              4.0,
+              8.8
+            ],
+            "target": [
+              0.2,
+              3.7,
+              1.4
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "30_pirateHarbor",
+      "frames": 79,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "RAIN_OVERCAST",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 79,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "31_pirateHarbor",
+      "frames": 98,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "whistle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "steam",
+          "pos": [
+            -0.5,
+            3.0,
+            2.2
+          ],
+          "rate": 7
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.4,
+              4.0,
+              9.4
+            ],
+            "target": [
+              0.0,
+              3.7,
+              1.5
+            ]
+          },
+          {
+            "f": 98,
+            "pos": [
+              -0.4,
+              3.9,
+              8.0
+            ],
+            "target": [
+              0.0,
+              3.8,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "32_pirateHarbor",
+      "frames": 56,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -1.4,
+                1.6
+              ]
+            },
+            {
+              "f": 56,
+              "pos": [
+                0.8,
+                2.7
+              ]
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "rain",
+          "area": [
+            -12,
+            -10,
+            12,
+            10
+          ],
+          "count": 90
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.8,
+              5.2,
+              14.5
+            ],
+            "target": [
+              0.0,
+              3.6,
+              0.5
+            ]
+          },
+          {
+            "f": 56,
+            "pos": [
+              -0.8,
+              4.4,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "33_pirateHarbor",
+      "frames": 20,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -0.8,
+            1.2
+          ],
+          "yaw": 14,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "propDrop": {
+            "dropAt": 6,
+            "vx": 2.1,
+            "vz": 3.0,
+            "vy": 5.2,
+            "bounces": 2,
+            "landY": 0.0,
+            "wallZ": 5.6
+          },
+          "clips": [
+            {
+              "clip": "tripFall",
+              "at": 0
+            },
+            {
+              "clip": "panicFlail",
+              "at": 10
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "absolutely_shocked"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            3.2,
+            0.2
+          ],
+          "yaw": -42,
+          "prop": "whistle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "wishShiver",
+              "at": 6
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "shocked"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        },
+        {
+          "type": "dustPuff",
+          "pos": [
+            0.6,
+            0.3,
+            3.0
+          ],
+          "start": 24
+        }
+      ],
+      "camera": {
+        "fov": 49,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              3.8,
+              4.8,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.2,
+              1.6
+            ]
+          },
+          {
+            "f": 20,
+            "pos": [
+              3.0,
+              2.4,
+              9.2
+            ],
+            "target": [
+              1.0,
+              1.2,
+              3.2
+            ],
+            "ease": "easeOutCubic"
+          }
+        ],
+        "shake": [
+          {
+            "f0": 22,
+            "f1": 20,
+            "ampDeg": [
+              1.3,
+              1.0
+            ],
+            "mode": "random"
+          }
+        ]
+      }
+    },
+    {
+      "id": "34_pirateHarbor",
+      "frames": 62,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -0.8,
+            2.0
+          ],
+          "standY": 0.0,
+          "yaw": 12,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "armsUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smug"
+            }
+          ]
+        },
+        {
+          "character": "elder",
+          "pos": [
+            2.8,
+            1.6
+          ],
+          "yaw": -45,
+          "clips": [
+            {
+              "clip": "cheerLoop",
+              "at": 15
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happy_d"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            },
+            {
+              "shape": "crate",
+              "pos": [
+                -0.8,
+                0,
+                2.0
+              ],
+              "size": [
+                2.6,
+                2.0,
+                2.6
+              ]
+            }
+          ]
+        },
+        {
+          "type": "steam",
+          "pos": [
+            -0.5,
+            3.0,
+            2.2
+          ],
+          "rate": 7
+        }
+      ],
+      "camera": {
+        "fov": 47,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.4,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.4,
+              3.6,
+              1.8
+            ]
+          },
+          {
+            "f": 62,
+            "pos": [
+              -0.6,
+              5.2,
+              10.4
+            ],
+            "target": [
+              0.2,
+              4.2,
+              1.8
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "35_pirateHarbor",
+      "frames": 123,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -2.8,
+                1.4
+              ]
+            },
+            {
+              "f": 123,
+              "pos": [
+                -0.5999999999999999,
+                2.5
+              ]
+            }
+          ]
+        },
+        {
+          "character": "guard",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "whistle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 123,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "36_pirateHarbor",
+      "frames": 130,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.4,
+              4.0,
+              9.4
+            ],
+            "target": [
+              0.0,
+              3.7,
+              1.5
+            ]
+          },
+          {
+            "f": 130,
+            "pos": [
+              -0.4,
+              3.9,
+              8.0
+            ],
+            "target": [
+              0.0,
+              3.8,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "37_pirateHarbor",
+      "frames": 125,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "panicFlail",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "absolutely_shocked"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "whistle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "panicFlail",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "shocked"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 48,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              1.8,
+              5.2,
+              14.5
+            ],
+            "target": [
+              0.0,
+              3.6,
+              0.5
+            ]
+          },
+          {
+            "f": 125,
+            "pos": [
+              -0.8,
+              4.4,
+              11.2
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ],
+        "shake": [
+          {
+            "f0": 4,
+            "f1": 48,
+            "ampDeg": [
+              1.2,
+              0.9
+            ],
+            "mode": "random"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 24,
+          "area": [
+            -10.5,
+            -6.5,
+            10.5,
+            -1.5
+          ],
+          "facing": 0,
+          "cheer": 0.0,
+          "spears": 0.15,
+          "mood": "shocked",
+          "seed": 1865
+        }
+      ]
+    },
+    {
+      "id": "38_pirateHarbor",
+      "frames": 75,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -1.4,
+                1.6
+              ]
+            },
+            {
+              "f": 75,
+              "pos": [
+                0.8,
+                2.7
+              ]
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 46,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -2.2,
+              4.6,
+              11.8
+            ],
+            "target": [
+              0.0,
+              3.5,
+              1.2
+            ]
+          },
+          {
+            "f": 75,
+            "pos": [
+              0.8,
+              4.2,
+              9.8
+            ],
+            "target": [
+              0.0,
+              3.6,
+              1.2
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "39_pirateHarbor",
+      "frames": 110,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "presentPlate",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ]
+        },
+        {
+          "character": "elder",
+          "pos": [
+            2.2,
+            1.8
+          ],
+          "yaw": -42,
+          "clips": [
+            {
+              "clip": "rest",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smile"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 45,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              2.6,
+              4.2,
+              10.6
+            ],
+            "target": [
+              0.2,
+              3.6,
+              1.4
+            ]
+          },
+          {
+            "f": 110,
+            "pos": [
+              1.4,
+              4.0,
+              8.8
+            ],
+            "target": [
+              0.2,
+              3.7,
+              1.4
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "40_pirateHarbor",
+      "frames": 82,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            2.2
+          ],
+          "yaw": 4,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "laughBounce",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happy_d"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 50,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              -1.5,
+              5.8,
+              16.0
+            ],
+            "target": [
+              0.0,
+              4.2,
+              -1.5
+            ]
+          },
+          {
+            "f": 82,
+            "pos": [
+              1.5,
+              5.0,
+              12.8
+            ],
+            "target": [
+              0.0,
+              3.8,
+              0.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 24,
+          "area": [
+            -10.5,
+            -6.5,
+            10.5,
+            -1.5
+          ],
+          "facing": 0,
+          "cheer": 0.85,
+          "spears": 0.15,
+          "mood": "smile",
+          "seed": 1868
+        }
+      ]
+    },
+    {
+      "id": "41_pirateHarbor",
+      "frames": 109,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            -1.4,
+            2.0
+          ],
+          "yaw": 26,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "walk",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "alright"
+            }
+          ],
+          "path": [
+            {
+              "f": 0,
+              "pos": [
+                -2.8,
+                1.4
+              ]
+            },
+            {
+              "f": 109,
+              "pos": [
+                -0.5999999999999999,
+                2.5
+              ]
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            2.2,
+            1.6
+          ],
+          "yaw": -44,
+          "prop": "whistle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "pointUp",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "skeptic"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 44,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.4,
+              4.0,
+              9.4
+            ],
+            "target": [
+              0.0,
+              3.7,
+              1.5
+            ]
+          },
+          {
+            "f": 109,
+            "pos": [
+              -0.4,
+              3.9,
+              8.0
+            ],
+            "target": [
+              0.0,
+              3.8,
+              1.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      }
+    },
+    {
+      "id": "42_pirateHarbor",
+      "frames": 169,
+      "set": "pirateHarbor",
+      "setParams": {
+        "variant": "bakery"
+      },
+      "look": "DUSK_MAGENTA",
+      "lookOverrides": {
+        "post": {
+          "ao": {
+            "radius": 1.0,
+            "intensity": 0
+          },
+          "bloom": {
+            "strength": 0,
+            "radius": 0.5,
+            "threshold": 1.0
+          }
+        }
+      },
+      "motionBlur": "off",
+      "actors": [
+        {
+          "character": "hero",
+          "pos": [
+            0.0,
+            3.2
+          ],
+          "standY": 2.0,
+          "yaw": 0,
+          "prop": "kettle",
+          "propHand": "R",
+          "propL": "pie",
+          "clips": [
+            {
+              "clip": "cheerLoop",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "happy_d"
+            }
+          ]
+        },
+        {
+          "character": "elder",
+          "pos": [
+            -3.4,
+            2.4
+          ],
+          "yaw": 36,
+          "clips": [
+            {
+              "clip": "laughBounce",
+              "at": 0
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "glee"
+            }
+          ]
+        },
+        {
+          "character": "rival",
+          "pos": [
+            3.4,
+            2.4
+          ],
+          "yaw": -36,
+          "prop": "whistle",
+          "propHand": "R",
+          "clips": [
+            {
+              "clip": "cheerLoop",
+              "at": 8
+            }
+          ],
+          "faces": [
+            {
+              "f": 0,
+              "v": "smile"
+            }
+          ]
+        }
+      ],
+      "vfx": [
+        {
+          "type": "props",
+          "items": [
+            {
+              "shape": "crate",
+              "pos": [
+                -4.6,
+                0,
+                1.0
+              ],
+              "size": [
+                2.2,
+                1.7,
+                2.2
+              ]
+            },
+            {
+              "shape": "pie",
+              "pos": [
+                -4.6,
+                1.72,
+                1.0
+              ],
+              "size": [
+                1.05,
+                1,
+                1
+              ]
+            },
+            {
+              "shape": "crate",
+              "pos": [
+                0.0,
+                0,
+                3.2
+              ],
+              "size": [
+                2.8,
+                2.0,
+                2.8
+              ]
+            }
+          ]
+        }
+      ],
+      "camera": {
+        "fov": 52,
+        "keys": [
+          {
+            "f": 0,
+            "pos": [
+              0.0,
+              5.4,
+              13.5
+            ],
+            "target": [
+              0.0,
+              4.6,
+              2.4
+            ]
+          },
+          {
+            "f": 169,
+            "pos": [
+              0.0,
+              8.6,
+              21.5
+            ],
+            "target": [
+              0.0,
+              5.2,
+              -2.5
+            ],
+            "ease": "easeInOutQuad"
+          }
+        ]
+      },
+      "crowds": [
+        {
+          "palette": "fire",
+          "count": 34,
+          "area": [
+            -11.5,
+            -5.5,
+            11.5,
+            1.0
+          ],
+          "facing": 0,
+          "cheer": 0.9,
+          "spears": 0.25,
+          "seed": 559
+        }
+      ]
+    }
+  ]
+}
